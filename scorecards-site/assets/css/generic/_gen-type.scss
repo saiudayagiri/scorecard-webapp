@@ -201,7 +201,7 @@ ol,
 
     &:before {
       @extend %text--body-1;
-      content: '0' counter(numbered-list) '.';
+      content: counter(numbered-list, decimal-leading-zero) '.';
       font-family: $font-sans;
       left: -30px;
       position: absolute;
